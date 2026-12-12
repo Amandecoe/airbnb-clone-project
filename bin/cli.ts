@@ -11,4 +11,8 @@ program.description('Start a New Session').
             '25',
             )
         .option('-b | --break <break_duration>', 'Duration of a break session', '5' )
+        .action(async function () {
+            const options = this.opts();
+            console.log(options);
+        })
 program.parse()
